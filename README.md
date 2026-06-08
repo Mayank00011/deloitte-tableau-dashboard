@@ -1,14 +1,8 @@
 # Data Visualization and Analysis 🧠📊
 
-This repository contains projects based on virtual internships and simulations using **Power BI**, **Tableau**, and **Excel**. These projects focus on real-world business problems and demonstrate data analysis, dashboard creation, and business insight generation.
+This repository contains projects based on virtual internships and simulations using **Power BI** and **Tableau**. These projects focus on real-world business problems and demonstrate data analysis, dashboard creation, and business insight generation.
 
-## 🔍 Projects Included
-
-### 1. Tata Data Visualization Internship (Power BI)
-- **Tool Used:** Power BI  
-- **Goal:** Created data dashboards for answering business questions using an online retail dataset.  
-- **Key Tasks:** Data cleaning, DAX formulas, visualization, and analysis.  
-- **Business Outcome:** Helped CEO and CMO make strategic decisions based on revenue, customer segmentation, and demand.
+## 🔍 Project Included
 
 ### 2. Deloitte Australia Data Analytics Internship (Tableau & Excel)
 - **Tools Used:** Tableau, Excel  
@@ -29,8 +23,8 @@ This repository contains projects based on virtual internships and simulations u
 
 ## 🙋 About Me
 
-👋 Hi, I'm **Saurabh Badhani**, a BCA student (DSB Campus, Nainital, graduating 2026).  
-🔗 [LinkedIn](https://www.linkedin.com/) | [GitHub](https://github.com/saurabh-badhani)
+👋 Hi, I'm **Mayank Negi**, a B.TECH student (Graphic Era Hill University,Bhimtal, graduating 2027).  
+🔗 [LinkedIn](https://www.linkedin.com/mayank-negi01) | [GitHub](https://github.com/mayank00011)
 
 ---
 
@@ -38,5 +32,5 @@ This repository contains projects based on virtual internships and simulations u
 
 For collaboration or internship opportunities:  
 📍 India (Remote Preferred)  
-📧 email-> saurabhbadhani999@gmail.com | 📱 +91-7906282103
+📧 email-> negim1609@gmail.com | 📱 +91-6396615140
 
